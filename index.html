@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CFG Text Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260513-top-actions">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div>
+        <h1>CFG Text Generator</h1>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="panel panel-left">
+        <div class="panel-header">
+          <div>
+            <h2>Grammar Editor</h2>
+          </div>
+          <div class="panel-actions">
+            <button id="save-btn" class="secondary-button" type="button">Save</button>
+            <button id="clear-btn" class="secondary-button" type="button">Clear</button>
+          </div>
+        </div>
+
+        <div class="controls-grid">
+          <label class="control">
+            <span>Preset grammar</span>
+            <select id="preset-grammar-select">
+              <option value="defaultGrammar.txt" selected>Default</option>
+              <option value="makananIndonesia.txt">makananIndonesia.txt</option>
+              <option value="chatkedosen.txt">chatkedosen.txt</option>
+              <option value="grextension.txt">grextension.txt</option>
+              <option value="dongeng.txt">dongeng.txt</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Grammar file</span>
+            <input id="grammar-file-input" type="file" accept=".txt,.cfg,.pcfg,text/plain">
+          </label>
+        </div>
+
+        <label class="editor-label" for="grammar-input">Grammar text</label>
+        <textarea id="grammar-input" spellcheck="false" placeholder="Paste your weighted CFG here..."># Contoh grammar
+1 ROOT S P O .
+1 ROOT apakah S P O ?
+1 S S dan S
+1 S saya
+1 S kucing
+1 S budi
+1 P makan
+1 P membawa
+1 P mencari
+1 P membeli
+1 O O dan O
+1 O nasi
+1 O buku
+1 O tas
+1 O ikan</textarea>
+
+        <div id="status-box" class="status-box" aria-live="polite" hidden></div>
+      </section>
+
+      <section class="panel panel-right">
+        <div class="panel-header">
+          <div>
+            <h2>Output</h2>
+          </div>
+          <div class="summary-pill">
+            <span id="grammar-summary">No grammar loaded yet</span>
+          </div>
+        </div>
+
+        <div class="output-controls">
+          <label class="control control-inline" for="sentence-count-input">
+            <span>Jumlah kalimat</span>
+            <input id="sentence-count-input" type="number" min="1" max="50" value="5">
+          </label>
+          <button id="generate-btn" class="primary-button" type="button">Generate Sentences</button>
+        </div>
+
+        <div class="output-box-wrap">
+          <button id="copy-output-btn" class="icon-button" type="button" aria-label="Copy output" title="Copy output">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 1H6a2 2 0 0 0-2 2v12h2V3h10V1Zm3 4H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H10V7h9v14Z"/>
+            </svg>
+          </button>
+          <textarea id="output-box" class="output-box" readonly></textarea>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js?v=20260513-top-actions"></script>
+</body>
+</html>

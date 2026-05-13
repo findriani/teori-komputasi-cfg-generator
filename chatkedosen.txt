@@ -1,0 +1,157 @@
+# Format mengechat Dosen
+# CFG yang bisa membuat kalimat untuk mengechat dosen
+# 2211016210023 / Muhammad Hafi
+# 2211016210025 / Muhammad Hafi Mufaddhol
+
+# Start
+
+1	ROOT	S , P1 , B1 , I , P2 .
+1	ROOT	S , B1 , I , P2 .
+1	ROOT	S , P1 , I , P2 .
+1	ROOT	S , I , P2 .
+
+# Rule Lainnya
+
+1	S	A1
+3	S	A
+
+2	A	assalamualaikum E A1
+2	A	shalom A1
+1	A	A1
+
+1	A1	selamat B
+
+1	HR	senin
+1	HR	selasa
+1	HR	rabu
+1	HR	kamis
+1	HR	jumat
+1 	HR	sabtu
+1	HR	minggu
+2	HR	
+
+1	B	pagi
+1	B	siang
+1	B	sore
+1	B	malam
+
+1	P1	C L dengan nim N1 dari prodi L1 angkatan N2
+1	P1	C L dari prodi L1 angkatan N2
+1	P1	C L dari prodi L1
+
+2	C	perkenalkan E , D
+1	C	D
+
+2	D	saya
+1	D	ulun
+
+1	E	pak
+1	E	bu
+
+1	L	Udin
+1	L	Zilo
+
+1	L1	statistika
+1	L1	ilmu komputer
+1	L1	fisika
+
+1	N1	034257
+1	N1	123456
+
+1	N2	2020
+1	N2	2021
+1	N2	2022
+
+1	B1	F G jika mengganggu H E
+
+3	F	mohon maaf
+2	F	maaf
+1	F	permisi E F
+
+1	G	sebelumnya
+1	G	sebelumnya E
+1	G	E
+1	G	
+
+1	H	waktunya
+1	H	pekerjaannya
+1	H	
+
+
+1	I	D J K M O P HR N
+1	I	D J K Q O P N HR R 
+1	I	D J K W N HR 
+1	I	D J K W N HR 
+1	I	D J K M T T2 U 
+
+1	J	ingin
+1	J	mau
+1	J 	hendak
+1	J	berniat
+
+1	K	menanyakan
+1	K	mengkonfirmasi
+1	K	meminta
+
+1	M	kapan
+1	M	dimana
+1	M	tempat
+
+1	N	besok
+1	N	lusa
+1	N	minggu depan
+1	N	kemarin
+
+1	O	pengumpulan
+1	O	pengiriman
+1	O	penguploadan
+
+1	P	tugas
+1	P	latihan
+1	P	pr
+
+1	Q	bisakah
+1	Q	bolehkah
+
+1	R	diperpanjang
+1	R	diperlama
+1	R	dibuka kembali
+
+1	T	perkuliahan
+1	T	kelas
+1	T	mata kuliah
+
+2	T2	T2 dan T2
+1	T2	organisasi komputer
+1	T2	teori komputasi
+1	T2	bahasa inggris
+1	T2	pemrograman
+
+1	U	U atau U
+3	U	dilaksanakan
+3	U	diadakan
+
+3	W	W dan W
+2	W	materi
+2	W	ppt
+2	W	pdf
+
+
+
+1	P2	Z Y
+
+1	Z	Mungkin itu saja yang ingin D sampaikan
+1	Z	Itu saja yang D sampaikan
+
+1	Y	X
+1	Y	X V
+1	Y	X E
+1	Y	X E V
+
+1	X	terima kasih
+1	X	makasih
+
+1	V	wassalamalaikum wr wb
+1	V	A1
+
+

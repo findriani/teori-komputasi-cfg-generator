@@ -1,0 +1,16 @@
+# Contoh grammar
+1 ROOT S P O .
+1 ROOT apakah S P O ?
+1 S S dan S
+1 S saya
+1 S kucing
+1 S budi
+1 P makan
+1 P membawa
+1 P mencari
+1 P membeli
+1 O O dan O
+1 O nasi
+1 O buku
+1 O tas
+1 O ikan

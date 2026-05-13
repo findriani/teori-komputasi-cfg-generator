@@ -1,0 +1,192 @@
+# Grammar pembangkit dongeng (Bahasa Indonesia)
+
+# ==========================================================
+# ROOT: pilih kerangka cerita
+# Bobot lebih tinggi untuk arc pahlawan & ajaib
+# arc peringatan dan kutukan tetap muncul tapi lebih jarang.
+# ==========================================================
+3 ROOT Pembuka Pahlawan Berpredikat tinggal di TempatFrasa . ArcPahlawan
+1 ROOT Pembuka Pahlawan tinggal di TempatFrasa . ArcPeringatan
+2 ROOT Pembuka Pahlawan dikutuk menjadi WujudKutukan oleh PenjahatPengutuk . ArcKutukan
+3 ROOT Pembuka Pahlawan adalah anak yang DaftarSifat dan tinggal di TempatFrasa . ArcAjaib
+
+# === Pembuka ===
+1 Pembuka Pada zaman dahulu kala ,
+1 Pembuka Konon , di sebuah negeri yang jauh ,
+1 Pembuka Dahulu kala , ketika dunia masih muda ,
+1 Pembuka Di balik tujuh gunung dan tujuh lembah ,
+1 Pembuka Pada masa ketika para dewa masih berjalan di antara manusia ,
+1 Pembuka Di sebuah masa yang telah lama dilupakan ,
+
+# === Predikat opsional setelah Pahlawan (kosong lebih sering, agar tidak bertele-tele) ===
+4 Berpredikat
+1 Berpredikat yang DaftarSifat
+1 Berpredikat , putra satu-satunya dari seorang petani miskin ,
+1 Berpredikat , yang tidak memiliki sanak saudara ,
+
+# ==========================================================
+# REKURSI 1: Daftar sifat
+# Bobot lebih tinggi untuk satu sifat.
+# ==========================================================
+6 DaftarSifat Sifat
+2 DaftarSifat Sifat dan Sifat
+1 DaftarSifat Sifat , Sifat , dan Sifat
+
+# === Sifat baik ===
+1 Sifat baik hati
+1 Sifat pemberani
+1 Sifat jujur
+1 Sifat rajin
+1 Sifat penuh rasa ingin tahu
+1 Sifat sabar
+1 Sifat rendah hati
+
+# ==========================================================
+# REKURSI 2: Frasa tempat
+# Tempat sederhana, tempat dengan deskripsi, atau dua tempat sekaligus.
+# ==========================================================
+6 TempatFrasa Tempat
+2 TempatFrasa Tempat , jauh dari keramaian dunia
+2 TempatFrasa Tempat yang dikelilingi DeskripsiAlam
+1 TempatFrasa Tempat , di antara Tempat dan Tempat
+
+1 DeskripsiAlam kabut tebal sepanjang tahun
+1 DeskripsiAlam pohon-pohon raksasa yang berusia ribuan tahun
+1 DeskripsiAlam sungai-sungai yang airnya berkilau bagai perak
+1 DeskripsiAlam burung-burung yang menyanyi setiap fajar
+
+# ==========================================================
+# ARC 1: PAHLAWAN melawan penjahat
+# ==========================================================
+1 ArcPahlawan SuatuHari , raksasa jahat datang dan menculik Korban . Ia berangkat untuk menyelamatkannya . DalamPerjalanan , ia bertemu MakhlukAjaib yang memberinya pedang sakti . Dengan pedang itu , ia berhasil mengalahkan raksasa jahat dan membawa Korban pulang dengan selamat . AkhirBahagia
+1 ArcPahlawan SuatuHari , penyihir tua mencuri pusaka kerajaan dan melarikan diri ke gua yang dalam dan gelap . Ia berangkat memburu sang penyihir . DalamPerjalanan , ia bertemu MakhlukAjaib yang memberinya cermin ajaib untuk menembus segala ilusi . Dengan cermin itu , ia menemukan sang penyihir dan mengalahkannya dalam pertarungan sengit . AkhirBahagia
+1 ArcPahlawan SuatuHari , naga bermata api turun dari pegunungan dan membakar ladang-ladang desa . Ia bersumpah akan menghentikan sang naga . DalamPerjalanan , ia bertemu MakhlukAjaib yang memberinya seruling perak yang dapat menidurkan makhluk apa pun . Dengan seruling itu , ia menidurkan naga dan menusukkan tombak ke jantungnya . AkhirBahagia
+1 ArcPahlawan SuatuHari , ratu iblis menebar wabah ke seluruh negeri , dan Korban pun jatuh sakit . Ia berangkat mencari air kehidupan dari mata air suci . DalamPerjalanan , ia bertemu MakhlukAjaib yang menunjukkan jalan rahasia menuju mata air . Setelah mengalahkan ratu iblis yang menjaga tempat itu , ia membawa pulang air kehidupan dan menyembuhkan seluruh negerinya . AkhirBahagia
+
+# ==========================================================
+# REKURSI 3: Rangkaian perjalanan / rintangan
+# ==========================================================
+5 DalamPerjalanan Dalam perjalanannya
+2 DalamPerjalanan Setelah melewati Rintangan , ia melanjutkan perjalanan dan
+1 DalamPerjalanan Setelah melewati Rintangan dan Rintangan , dengan tubuh yang letih
+1 DalamPerjalanan Setelah berhari-hari melewati Rintangan
+
+1 Rintangan hutan yang penuh binatang buas
+1 Rintangan sungai yang deras dan dalam
+1 Rintangan padang pasir yang membakar
+1 Rintangan jurang yang tak berdasar
+1 Rintangan badai salju yang ganas
+1 Rintangan jembatan yang dijaga troll
+
+# ==========================================================
+# ARC 2: CERITA PERINGATAN
+# ==========================================================
+1 ArcPeringatan Namun , ia sangat serakah . Suatu hari , ia mencuri cincin bercahaya milik seorang peri hutan . Murka , peri itu mengutuknya menjadi seekor katak yang harus hidup di rawa selamanya . Begitulah , anak-anak , keserakahan hanya membawa kebinasaan .
+1 ArcPeringatan Namun , ia sangat sombong . Ia menertawakan seorang nenek tua yang meminta sedekah , tidak tahu bahwa nenek itu sebenarnya seorang penyihir sakti . Sang penyihir mengutuknya menjadi patung batu di tengah alun-alun , agar semua orang dapat melihat kesombongannya . Sejak hari itu , penduduk negeri selalu mengingatkan anak-anak mereka untuk tidak menjadi sombong .
+1 ArcPeringatan Namun , ia sangat malas . Ketika musim panen tiba , ia menolak bekerja dan hanya tidur sepanjang hari . Ketika musim dingin datang , lumbungnya kosong dan tidak seorang pun tetangga mau menolongnya . Ia pun mati kedinginan , dan kisahnya menjadi peringatan bagi siapa pun yang lupa akan kerja keras .
+1 ArcPeringatan Namun , ia sangat pendendam . Karena dendam kepada saudaranya sendiri , ia pergi ke hutan yang lebat untuk meminta bantuan kekuatan jahat . Di sana ia tersesat dan tidak pernah kembali . Begitulah , anak-anak , dendam hanya menyesatkan langkah .
+
+# ==========================================================
+# ARC 3: KUTUKAN dan pembebasan
+# ==========================================================
+1 ArcKutukan Selama bertahun-tahun ia hidup dalam wujud itu , mencari cara untuk memulihkan dirinya . Akhirnya , seorang peri hutan berkata bahwa kutukan hanya akan patah jika ia menerima ciuman tulus dari Korban . Setelah pencarian panjang yang melelahkan , ia menemukannya , dan kutukan itu pun terpatahkan . AkhirPembebasan
+1 ArcKutukan Ia mengembara melintasi banyak negeri , menanggung penderitaan dan ejekan . Suatu hari , ia menolong seorang kakek tua misterius tanpa mengharap balasan apa pun . Kakek itu ternyata adalah dewa yang menyamar , dan karena kebaikan hatinya , kutukan itu pun dicabut . AkhirPembebasan
+1 ArcKutukan Ia hidup tersembunyi di hutan yang lebat , merindukan wujud aslinya . Suatu hari , Korban tersesat dan ia menyelamatkannya tanpa mengungkap jati dirinya . Cinta yang tumbuh dari kebaikan itulah yang akhirnya memutus kutukannya . AkhirPembebasan
+
+# ==========================================================
+# ARC 4: Pertemuan ajaib
+# ==========================================================
+1 ArcAjaib SuatuHari , ia bertemu seorang peri hutan yang memberinya seruling perak . Setiap kali ditiup , seruling itu memanggil hewan-hewan hutan untuk membantunya . Berkat hewan-hewan itu , ia berhasil menyelamatkan Korban dari cengkeraman raksasa jahat . AkhirBahagia
+1 ArcAjaib SuatuHari , ia bertemu seekor rusa putih yang memberinya cermin ajaib . Cermin itu dapat memperlihatkan kebenaran di balik segala tipu daya . Dengan cermin itu , ia mengungkap pengkhianatan seorang menteri jahat di istana dan menyelamatkan rajanya . AkhirBahagia
+1 ArcAjaib SuatuHari , ia bertemu burung emas yang dapat berbicara , yang memberinya biji kacang ajaib . Ia menanam biji itu , dan tumbuhlah pohon raksasa yang menjulang hingga ke negeri di atas awan . Di sana ia menemukan harta karun yang telah lama hilang dan membawanya pulang . AkhirBahagia
+1 ArcAjaib SuatuHari , ia bertemu nenek bijak dari gunung yang memberinya jubah tak terlihat . Dengan jubah itu , ia menyelinap ke sarang penyihir tua dan membebaskan anak-anak desa yang diculik . AkhirBahagia
+
+# ==========================================================
+# REKURSI 4: Daftar pemberi / penolong di akhir cerita
+# ==========================================================
+6 AkhirBahagia Sejak saat itu , ia hidup bahagia di negerinya , dan namanya dikenang sepanjang masa .
+3 AkhirBahagia Rakyat negeri itu menyambutnya sebagai pahlawan , dan ia hidup dengan tenteram hingga akhir hayatnya .
+3 AkhirBahagia Desanya pun menjadi makmur , dan kisahnya diceritakan turun-temurun .
+2 AkhirBahagia Ia tidak pernah melupakan PihakBerjasa , dan setiap tahun ia kembali untuk berziarah . Namanya dikenang sepanjang masa .
+
+# Rekursi untuk daftar pihak berjasa
+4 PihakBerjasa MakhlukAjaib
+2 PihakBerjasa MakhlukAjaib dan MakhlukAjaib
+1 PihakBerjasa MakhlukAjaib , MakhlukAjaib , dan MakhlukAjaib
+
+# === Akhir kutukan ===
+3 AkhirPembebasan Ia kembali menjadi manusia seutuhnya , dan hidup tenang setelahnya .
+2 AkhirPembebasan Ia menikah dengan penyelamatnya , dan mereka hidup berbahagia selamanya .
+1 AkhirPembebasan Sejak hari itu , ia mengabdikan hidupnya untuk menolong orang lain yang menderita seperti dirinya dulu .
+
+# ==========================================================
+# Komponen lain
+# ==========================================================
+
+# === Tokoh pahlawan (yang lebih klasik diberi bobot lebih tinggi) ===
+3 Pahlawan seorang pemuda bernama NamaLakiLaki
+3 Pahlawan seorang gadis bernama NamaPerempuan
+2 Pahlawan seorang pemburu miskin bernama NamaLakiLaki
+2 Pahlawan seorang putri bernama NamaPerempuan
+2 Pahlawan seorang anak yatim bernama NamaLakiLaki
+1 Pahlawan seorang penenun bernama NamaPerempuan
+1 Pahlawan seorang nelayan tua bernama NamaLakiLaki
+1 Pahlawan seorang anak gembala bernama NamaLakiLaki
+
+# === Nama tokoh ===
+1 NamaLakiLaki Arya
+1 NamaLakiLaki Bima
+1 NamaLakiLaki Joko
+1 NamaLakiLaki Raden
+1 NamaLakiLaki Surya
+1 NamaLakiLaki Wira
+1 NamaPerempuan Dewi
+1 NamaPerempuan Sari
+1 NamaPerempuan Melati
+1 NamaPerempuan Ratna
+1 NamaPerempuan Citra
+1 NamaPerempuan Ayu
+
+# === Makhluk ajaib penolong ===
+2 MakhlukAjaib seorang peri hutan
+2 MakhlukAjaib seorang kakek tua misterius
+1 MakhlukAjaib burung emas yang dapat berbicara
+2 MakhlukAjaib nenek bijak dari gunung
+1 MakhlukAjaib seekor rusa putih
+1 MakhlukAjaib pertapa yang telah hidup seribu tahun
+
+# === Tempat ===
+3 Tempat sebuah desa kecil di kaki gunung
+2 Tempat hutan yang lebat
+2 Tempat istana di tepi danau
+2 Tempat negeri di balik awan
+1 Tempat pulau terpencil di tengah laut
+1 Tempat lembah tersembunyi
+1 Tempat sebuah pondok di tepi hutan
+
+# === Korban / orang yang ditolong ===
+3 Korban sang putri
+1 Korban adik perempuannya
+2 Korban ibunya yang renta
+2 Korban sahabat masa kecilnya
+1 Korban seluruh penduduk desa
+
+# === Penanda waktu ===
+3 SuatuHari Pada suatu hari
+2 SuatuHari Suatu pagi
+2 SuatuHari Pada malam bulan purnama
+1 SuatuHari Ketika musim gugur tiba
+1 SuatuHari Pada hari terakhir musim panas
+
+# === Wujud kutukan ===
+1 WujudKutukan seekor katak
+1 WujudKutukan patung batu
+1 WujudKutukan serigala buas
+1 WujudKutukan pohon tua
+1 WujudKutukan seekor burung gagak
+
+# === Penjahat pengutuk ===
+2 PenjahatPengutuk seorang penyihir tua yang kejam
+2 PenjahatPengutuk seorang peri yang murka
+1 PenjahatPengutuk ratu iblis dari negeri bayangan
+1 PenjahatPengutuk dewa hutan yang tersinggung

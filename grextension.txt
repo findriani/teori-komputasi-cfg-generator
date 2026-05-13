@@ -1,0 +1,88 @@
+1 ROOT I need an extension because PLEA  .
+
+10 PLEA EXCUSE
+1 PLEA EXCUSE , and  then PLEA
+1 PLEA EXCUSE , and on top of that PLEA
+1 PLEA EXCUSE , and as if that wasn't enough PLEA
+1 PLEA EXCUSE , and then get this, PLEA
+1 PLEA EXCUSE , and just then PLEA
+1 PLEA EXCUSE , and, well I a little embarassed about this, but PLEA
+1 PLEA EXCUSE , and I'm sure you've heard this before, but PLEA
+1 PLEA EXCUSE , and if you can believe it, PLEA
+1 PLEA EXCUSE , and then, just when my mojo was getting back on its feet, PLEA
+1 PLEA EXCUSE , and just then PLEA
+1 PLEA EXCUSE , and right about then PLEA
+1 PLEA EXCUSE , and then if I recall correctly PLEA
+1 PLEA EXCUSE , oh, and then PLEA
+
+
+1 EXCUSE my disk got erased
+1 EXCUSE my dog ate my SOMETHING
+1 EXCUSE my roommate ate my SOMETHING
+1 EXCUSE I didn't know I was in this class	
+1 EXCUSE I thought I already graduated	
+1 EXCUSE my dorm burned down	
+1 EXCUSE I spent all weekend hung-over	
+1 EXCUSE I had LOTS-OF-WORK
+1 EXCUSE well, it's all a haze	
+1 EXCUSE I had to go to ATHLETIC-EVENT	
+1 EXCUSE I had to practice for ATHLETIC-EVENT	
+1 EXCUSE I had to worry about ATHLETIC-EVENT	
+1 EXCUSE I lost a lot of money ATHLETIC-EVENT	
+1 EXCUSE I forgot how to write	
+1 EXCUSE all my pencils broke	
+1 EXCUSE the bookstore was out of erasers	
+1 EXCUSE I used up all my paper	
+1 EXCUSE I had to go to this really worthwhile event	
+1 EXCUSE I had to make up a lot of documentation for the Navy in a big hurry	
+1 EXCUSE I got stuck in a blizzard at Tahoe	
+1 EXCUSE I skied into a tree	
+1 EXCUSE my karma wasn't good	
+1 EXCUSE I just didn't feel like working	
+1 EXCUSE it was just too nice outside	
+1 EXCUSE the programming language was inadequately abstract	
+1 EXCUSE I had to do laundry	
+1 EXCUSE I lost my SOMETHING	
+1 EXCUSE my SOMETHING had a problem of a private nature	
+1 EXCUSE my SOMETHING was confiscated by res-ed	
+1 EXCUSE my SOMETHING was set alight and thrown off the roof	
+1 EXCUSE my SOMETHING was enshrowded in a mysterious fog for three days and then vanished	
+1 EXCUSE I had recurring dreams about my SOMETHING	
+
+
+1 LOTS-OF-WORK NUMBER midterms	
+1 LOTS-OF-WORK NUMBER midterms and NUMBER papers	
+1 LOTS-OF-WORK to finish my doctoral thesis	
+1 LOTS-OF-WORK NUMBER programs in NUMBER different languages	
+
+
+1 ATHLETIC-EVENT an alligator wrestling meet	
+1 ATHLETIC-EVENT an intramural monster truck meet	
+1 ATHLETIC-EVENT the Winter Olympics	
+1 ATHLETIC-EVENT the four-square semi-finals	
+
+
+1 NUMBER 4	
+1 NUMBER 7	
+1 NUMBER like, a billion	
+1 NUMBER tons of	
+1 NUMBER mega	
+1 NUMBER like, a bunch,	
+
+
+1 SOMETHING disk	
+1 SOMETHING backpack	
+1 SOMETHING mind	
+1 SOMETHING sense of purpose	
+1 SOMETHING book	
+1 SOMETHING notes	
+1 SOMETHING Mac	
+1 SOMETHING computer	
+1 SOMETHING module specification	
+1 SOMETHING printout	
+1 SOMETHING dreams	
+1 SOMETHING motivation	
+
+
+
+

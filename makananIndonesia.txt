@@ -1,0 +1,129 @@
+# Pembangkit Kalimat Deskriptif pada Makanan Khas Indonesia
+# Deskripsi: 
+# 2211016210006/Muhammad Anhar Tamim
+# 2211016210022/Ahmad Rafli
+
+# Start
+
+1 ROOT MAKANAN DESKRIPSI
+
+# RULE LAINNYA
+
+2 DESKRIPSI DESKRIPSI , ditambah MAKANAN DESKRIPSI
+1 DESKRIPSI yang memiliki rasa RASA dan sedikit rasa RASA yang ADJ menghasilkan kenikmatan DESKRIPSI
+1 DESKRIPSI yang terdiri dari DAFTARBUMBU memperkuat rasa RASA yang ADJ 
+1 DESKRIPSI yang memiliki cita rasa RASA yang luar biasa, melebur di lidah dengan cita ADJ yang ADJ
+1 DESKRIPSI yang rasanya ADJ membawa kita ke dalam pertualangan kuliner yang ADJ 
+1 DESKRIPSI dengan sentuhan BUMBU yang ADJ membuat makanan yang ADJ 
+1 DESKRIPSI dengan kombinasi ADJ , dari RASA hingga RASA , sangat ADJ 
+1 DESKRIPSI yang memancarkan aroma BUMBU yang ADJ dan ADJ sebelum kita mencicipinya 
+1 DESKRIPSI yang terbuat dari bahan-bahan ADJ sehingga memperlihatkan kualitas yang ADJ 
+1 DESKRIPSI yang menampilkan inovasi yang ADJ dalam penyajiannya 
+1 DESKRIPSI yang tidak hanya ADJ , tetapi juga memberikan rasa yang ADJ dan ADJ 
+1 DESKRIPSI yang memberikan sensasi ADJ dengan perpaduan RASA yang ADJ 
+1 DESKRIPSI yang ADJ dari penggunaan DAFTARBUMBU lokal menjadikan makanan ini ADJ dan sangat ADJ 
+1 DESKRIPSI yang tidak hanya memuaskan dengan ADJ , tetapi juga menghadirkan sensasi yang ADJ dan ADJ 
+1 DESKRIPSI yang terbuat dari DAFTARBUMBU menghasilkan karakter yang ADJ pada makanan ini
+
+5 MAKANAN MAKANAN dan MAKANAN
+1 MAKANAN nasi goreng 
+1 MAKANAN mie goreng
+1 MAKANAN ayam goreng
+1 MAKANAN bebek goreng
+1 MAKANAN ayam bakar
+1 MAKANAN rendang
+1 MAKANAN nasi cumi hitam pak kris
+1 MAKANAN sate kambing
+1 MAKANAN gulai kambing
+1 MAKANAN bakso beranak 
+1 MAKANAN nasi kuning
+1 MAKANAN gado-gado
+1 MAKANAN ketoprak
+1 MAKANAN nasi pecel
+1 MAKANAN soto banjar
+1 MAKANAN nasi uduk
+1 MAKANAN sambal matah
+1 MAKANAN pempek
+1 MAKANAN tahu goreng
+
+1 DAFTARBUMBU BUMBU
+3 DAFTARBUMBU DAFTARBUMBU dan BUMBU
+
+1 ADJ lezat
+1 ADJ enak
+1 ADJ segar
+1 ADJ hangat
+1 ADJ aromatik
+1 ADJ kaya
+1 ADJ mewah
+1 ADJ lembut
+1 ADJ nikmat
+1 ADJ berbumbu
+1 ADJ eksotis
+1 ADJ sedap
+1 ADJ unik
+1 ADJ kenyal
+1 ADJ istimewa
+1 ADJ spesial
+1 ADJ rindu
+1 ADJ alami
+1 ADJ seimbang
+1 ADJ cocok
+1 ADJ langka
+1 ADJ harmonis
+1 ADJ sempurna
+1 ADJ menarik
+1 ADJ autentik
+1 ADJ eksplosif
+1 ADJ harum
+1 ADJ segar
+1 ADJ baik
+1 ADJ eksklusif
+1 ADJ elegan
+1 ADJ bergairah
+1 ADJ mahal
+1 ADJ fantastis
+1 ADJ ideal
+1 ADJ modern
+1 ADJ tradisional
+	
+1 BUMBU kecap manis
+1 BUMBU bawang merah
+1 BUMBU bawang putih
+1 BUMBU kecap asin
+1 BUMBU merica
+1 BUMBU garam
+1 BUMBU gula
+1 BUMBU minyak goreng
+1 BUMBU telur 
+1 BUMBU sayuran
+1 BUMBU kunyit
+1 BUMBU jahe
+1 BUMBU serai
+1 BUMBU daun jeruk purut
+1 BUMBU santan
+1 BUMBU lengkuas
+1 BUMBU daun salam
+1 BUMBU cabai merah
+1 BUMBU cabai rawit
+1 BUMBU kemiri
+1 BUMBU sereh
+1 BUMBU kacang
+
+1 RASA manis
+1 RASA asam
+1 RASA pahit
+1 RASA gurih
+1 RASA pedas
+1 RASA tawar
+1 RASA creamy
+1 RASA legit
+1 RASA asam manis
+1 RASA pedas manis
+1 RASA juicy
+1 RASA crispy
+1 RASA umami
+
+
+
+
