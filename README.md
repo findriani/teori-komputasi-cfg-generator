@@ -2,7 +2,7 @@
 
 Static web app for testing weighted CFG / PCFG grammars in the browser.
 
-This app is a tester for the Teori Komputasi / Theory of Computation assignment:
+This app is a tester for the *Teori Komputasi* (Theory of Computation) assignment:
 `Pembangkit Teks dengan CFG`.
 
 ## Features
